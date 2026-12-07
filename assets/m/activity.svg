@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 979" width="640" height="979" role="img" aria-labelledby="t d">
   <title id="t">Activity scan report</title>
-  <desc id="d">577 contributions all time: 508 commits, 510 pull requests, 16 public repositories, 18 languages. Best day 30 on 2025-11-19. 163 contributions in the last 52 weeks, busiest week 34.</desc>
+  <desc id="d">577 contributions all time: 508 commits, 510 pull requests, 16 public repositories, 18 languages. Best day 30 on 2025-11-19. 158 contributions in the last 52 weeks, busiest week 34.</desc>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
@@ -86,7 +86,7 @@
   <g><path d="M320 300L213.8 142.5A190 190 0 0 1 320 110Z" fill="#f0a23b" opacity=".13"/><path d="M320 300L320 110" stroke="#ffcf85" stroke-width="1.6"/>
     <animateTransform attributeName="transform" type="rotate" from="0 320 300" to="360 320 300" dur="6s" repeatCount="indefinite"/></g>
   <circle cx="320" cy="300" r="57" fill="#0a0b0e" stroke="#24262c"/>
-  <text class="sans ink" x="320" y="306" font-size="36" font-weight="700" text-anchor="middle">163</text>
+  <text class="sans ink" x="320" y="306" font-size="36" font-weight="700" text-anchor="middle">158</text>
   <text class="mono muted" x="320" y="326" font-size="12" letter-spacing="1.5" text-anchor="middle">52 WEEKS</text>
   <text class="mono muted" x="328" y="94" font-size="13" letter-spacing="1.5">NOW</text>
   <text class="mono soft" x="320" y="534" font-size="15" letter-spacing="1.5" text-anchor="middle">PEAK WEEK  34</text>
