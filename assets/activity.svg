@@ -31,57 +31,57 @@
   <g>
     <circle cx="946" cy="178" r="1.6" fill="#24262c"/>
     <circle cx="952.4" cy="178.4" r="1.6" fill="#24262c"/>
-    <circle cx="958.7" cy="179.5" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:0.3s" d="M964.1 183.3L970.3 166.7"/>
+    <path class="spoke" style="animation-delay:0.2s" d="M958.2 181.5L962.4 164.3"/>
+    <circle cx="964.8" cy="181.4" r="1.6" fill="#24262c"/>
     <circle cx="970.7" cy="184" r="1.6" fill="#24262c"/>
-    <circle cx="976.2" cy="187.2" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:0.7s" d="M979.9 192.6L986.7 184.7"/>
+    <path class="spoke" style="animation-delay:0.6s" d="M975 188.9L980.9 180.2"/>
+    <circle cx="981.3" cy="191.1" r="1.6" fill="#24262c"/>
     <circle cx="985.8" cy="195.6" r="1.6" fill="#24262c"/>
     <circle cx="989.9" cy="200.5" r="1.6" fill="#24262c"/>
     <circle cx="993.3" cy="205.9" r="1.6" fill="#24262c"/>
     <circle cx="996" cy="211.7" r="1.6" fill="#24262c"/>
     <circle cx="998.1" cy="217.8" r="1.6" fill="#24262c"/>
     <circle cx="999.4" cy="224" r="1.6" fill="#24262c"/>
-    <circle cx="1000" cy="230.4" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:1.6s" d="M997.8 236.6L1029.8 239.5"/>
+    <path class="spoke" style="animation-delay:1.5s" d="M998 230.5L1030.1 229.5"/>
+    <circle cx="999.8" cy="236.8" r="1.6" fill="#24262c"/>
     <circle cx="998.8" cy="243.1" r="1.6" fill="#24262c"/>
     <circle cx="997.2" cy="249.3" r="1.6" fill="#24262c"/>
     <circle cx="994.8" cy="255.2" r="1.6" fill="#24262c"/>
     <circle cx="991.7" cy="260.8" r="1.6" fill="#24262c"/>
-    <circle cx="987.9" cy="266" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:2.3s" d="M982.2 269.3L1044.9 333.9"/>
-    <path class="spoke" style="animation-delay:2.4s" d="M977.6 273.3L991.2 291.2"/>
+    <path class="spoke" style="animation-delay:2.2s" d="M986.4 264.8L1056.3 321.5"/>
+    <path class="spoke" style="animation-delay:2.3s" d="M982.2 269.3L997.9 285.4"/>
+    <circle cx="978.8" cy="274.9" r="1.6" fill="#24262c"/>
     <circle cx="973.5" cy="278.5" r="1.6" fill="#24262c"/>
     <circle cx="967.8" cy="281.4" r="1.6" fill="#24262c"/>
     <circle cx="961.8" cy="283.6" r="1.6" fill="#24262c"/>
-    <circle cx="955.6" cy="285.1" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:2.9s" d="M949.1 283.9L950.6 308.7"/>
-    <path class="spoke" style="animation-delay:3.1s" d="M942.9 283.9L941.9 301.5"/>
-    <path class="spoke" style="animation-delay:3.2s" d="M936.8 283.2L930.7 317.2"/>
+    <path class="spoke" style="animation-delay:2.8s" d="M955.2 283.2L959.6 307.7"/>
+    <path class="spoke" style="animation-delay:2.9s" d="M949.1 283.9L950.1 301.5"/>
+    <path class="spoke" style="animation-delay:3.1s" d="M942.9 283.9L940.9 318.4"/>
+    <circle cx="936.4" cy="285.1" r="1.6" fill="#24262c"/>
     <circle cx="930.2" cy="283.6" r="1.6" fill="#24262c"/>
-    <circle cx="924.2" cy="281.4" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:3.5s" d="M919.6 276.8L898.3 312.7"/>
-    <path class="spoke" style="animation-delay:3.6s" d="M914.4 273.3L900.8 291.2"/>
+    <path class="spoke" style="animation-delay:3.4s" d="M925 279.6L908.2 317.8"/>
+    <path class="spoke" style="animation-delay:3.5s" d="M919.6 276.8L908.1 296.1"/>
+    <circle cx="913.2" cy="274.9" r="1.6" fill="#24262c"/>
     <circle cx="908.4" cy="270.7" r="1.6" fill="#24262c"/>
     <circle cx="904.1" cy="266" r="1.6" fill="#24262c"/>
     <circle cx="900.3" cy="260.8" r="1.6" fill="#24262c"/>
-    <circle cx="897.2" cy="255.2" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:4.2s" d="M896.7 248.7L848 265.1"/>
-    <path class="spoke" style="animation-delay:4.3s" d="M895.1 242.7L884.9 244.9"/>
+    <path class="spoke" style="animation-delay:4.1s" d="M899.1 254.4L852.6 276.5"/>
+    <path class="spoke" style="animation-delay:4.2s" d="M896.7 248.7L886.9 252"/>
+    <circle cx="893.2" cy="243.1" r="1.6" fill="#24262c"/>
     <circle cx="892.2" cy="236.8" r="1.6" fill="#24262c"/>
-    <circle cx="892" cy="230.4" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:4.6s" d="M894.6 224.3L884.3 222.8"/>
+    <path class="spoke" style="animation-delay:4.5s" d="M894 230.5L883.6 230.2"/>
+    <circle cx="892.6" cy="224" r="1.6" fill="#24262c"/>
     <circle cx="893.9" cy="217.8" r="1.6" fill="#24262c"/>
     <circle cx="896" cy="211.7" r="1.6" fill="#24262c"/>
     <circle cx="898.7" cy="205.9" r="1.6" fill="#24262c"/>
     <circle cx="902.1" cy="200.5" r="1.6" fill="#24262c"/>
-    <circle cx="906.2" cy="195.6" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:5.3s" d="M912.1 192.6L883.2 159.1"/>
-    <path class="spoke" style="animation-delay:5.4s" d="M917 188.9L882.8 138.2"/>
-    <path class="spoke" style="animation-delay:5.5s" d="M922.3 185.7L916.4 174.3"/>
+    <path class="spoke" style="animation-delay:5.2s" d="M907.6 196.9L875 167.1"/>
+    <path class="spoke" style="animation-delay:5.3s" d="M912.1 192.6L872.2 146.4"/>
+    <path class="spoke" style="animation-delay:5.4s" d="M917 188.9L909.8 178.2"/>
+    <circle cx="921.3" cy="184" r="1.6" fill="#24262c"/>
     <circle cx="927.2" cy="181.4" r="1.6" fill="#24262c"/>
-    <circle cx="933.3" cy="179.5" r="1.6" fill="#24262c"/>
-    <path class="spoke" style="animation-delay:5.9s" d="M939.8 180.4L932.9 122.1"/>
+    <path class="spoke" style="animation-delay:5.8s" d="M933.8 181.5L920 124.4"/>
+    <circle cx="939.6" cy="178.4" r="1.6" fill="#24262c"/>
   </g>
   <g><path d="M946 232L862.1 107.6A150 150 0 0 1 946 82Z" fill="#f0a23b" opacity=".13"/><path d="M946 232L946 82" stroke="#ffcf85" stroke-width="1.6"/>
     <animateTransform attributeName="transform" type="rotate" from="0 946 232" to="360 946 232" dur="6s" repeatCount="indefinite"/></g>
