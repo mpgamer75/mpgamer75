@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 1619" width="640" height="1619" role="img" aria-labelledby="t d">
   <title id="t">Trophies</title>
-  <desc id="d">COMMITS 522, rank AAA; PULL REQUESTS 510, rank SS; CONTRIBUTIONS 589, rank AAA; LANGUAGES 13, rank S; EXPERIENCE 3.1 yrs, rank AAA; REPOSITORIES 16, rank B; STARS 16, rank B; FOLLOWERS 4, rank C; REVIEWS 0, rank none yet; ISSUES 0, rank none yet</desc>
+  <desc id="d">COMMITS 521, rank AAA; PULL REQUESTS 510, rank SS; CONTRIBUTIONS 593, rank AAA; LANGUAGES 12, rank S; EXPERIENCE 3.1 yrs, rank AAA; REPOSITORIES 16, rank B; STARS 16, rank B; FOLLOWERS 4, rank C; REVIEWS 0, rank none yet; ISSUES 0, rank none yet</desc>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
@@ -35,9 +35,9 @@
     <path d="M103 32L129 47L129 77L103 92L77 77L77 47Z" fill="none" stroke="#f0a23b" stroke-width="1" opacity=".35"/>
     <text class="sans" x="103" y="69" font-size="20" font-weight="800" text-anchor="middle" fill="#f0a23b" letter-spacing="1">AAA</text>
     <text class="mono muted" x="103" y="132" font-size="12" letter-spacing="1.5" text-anchor="middle">COMMITS</text>
-    <text class="sans ink" x="103" y="163" font-size="25" font-weight="600" text-anchor="middle">522</text>
+    <text class="sans ink" x="103" y="163" font-size="25" font-weight="600" text-anchor="middle">521</text>
     <rect x="24" y="178" width="158" height="4" rx="2" fill="#1a1c21"/>
-    <rect class="prog" style="animation-delay:0.6s" x="24" y="178" width="7" height="4" rx="2" fill="#f0a23b"/>
+    <rect class="prog" style="animation-delay:0.6s" x="24" y="178" width="6.6" height="4" rx="2" fill="#f0a23b"/>
     <text class="mono muted" x="103" y="201" font-size="11.5" text-anchor="middle">S at 1,000</text>
   </g></g>
   <g class="tile" style="animation-delay:90ms"><g transform="translate(327 80) scale(1.3544)">
@@ -61,9 +61,9 @@
     <path d="M103 32L129 47L129 77L103 92L77 77L77 47Z" fill="none" stroke="#f0a23b" stroke-width="1" opacity=".35"/>
     <text class="sans" x="103" y="69" font-size="20" font-weight="800" text-anchor="middle" fill="#f0a23b" letter-spacing="1">AAA</text>
     <text class="mono muted" x="103" y="132" font-size="12" letter-spacing="1.5" text-anchor="middle">CONTRIBUTIONS</text>
-    <text class="sans ink" x="103" y="163" font-size="25" font-weight="600" text-anchor="middle">589</text>
+    <text class="sans ink" x="103" y="163" font-size="25" font-weight="600" text-anchor="middle">593</text>
     <rect x="24" y="178" width="158" height="4" rx="2" fill="#1a1c21"/>
-    <rect class="prog" style="animation-delay:0.8s" x="24" y="178" width="28.1" height="4" rx="2" fill="#f0a23b"/>
+    <rect class="prog" style="animation-delay:0.8s" x="24" y="178" width="29.4" height="4" rx="2" fill="#f0a23b"/>
     <text class="mono muted" x="103" y="201" font-size="11.5" text-anchor="middle">S at 1,000</text>
   </g></g>
   <g class="tile" style="animation-delay:270ms"><g transform="translate(327 383.8) scale(1.3544)">
@@ -74,9 +74,9 @@
     <path d="M103 32L129 47L129 77L103 92L77 77L77 47Z" fill="none" stroke="#ffe2a6" stroke-width="1" opacity=".35"/>
     <text class="sans" x="103" y="71" font-size="26" font-weight="800" text-anchor="middle" fill="#ffe2a6" letter-spacing="0">S</text>
     <text class="mono muted" x="103" y="132" font-size="12" letter-spacing="1.5" text-anchor="middle">LANGUAGES</text>
-    <text class="sans ink" x="103" y="163" font-size="25" font-weight="600" text-anchor="middle">13</text>
+    <text class="sans ink" x="103" y="163" font-size="25" font-weight="600" text-anchor="middle">12</text>
     <rect x="24" y="178" width="158" height="4" rx="2" fill="#1a1c21"/>
-    <rect class="prog" style="animation-delay:0.9s" x="24" y="178" width="94.8" height="4" rx="2" fill="#ffe2a6"/>
+    <rect class="prog" style="animation-delay:0.9s" x="24" y="178" width="63.2" height="4" rx="2" fill="#ffe2a6"/>
     <text class="mono muted" x="103" y="201" font-size="11.5" text-anchor="middle">SS at 15</text>
   </g></g>
   <g class="tile" style="animation-delay:360ms"><g transform="translate(34 687.7) scale(1.3544)">
